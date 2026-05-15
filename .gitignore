@@ -1,0 +1,11 @@
+fraud_env/
+data/
+logs/
+model/xgb_fraud_model.pkl
+model/label_encoders.pkl
+model/model_config.pkl
+__pycache__/
+*.pyc
+*.dll
+*.so
+*.csv
